@@ -1,0 +1,10 @@
+.env
+auth.json
+state.db*
+logs/
+sessions/
+memories/
+workspace/
+local/
+*_cache/
+

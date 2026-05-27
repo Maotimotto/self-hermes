@@ -1,0 +1,13 @@
+name: self-hermes
+version: 0.1.0
+description: "Maotimotto 的个人 Hermes profile：提炼自 Agent2user memory 的交互偏好、工作方式和长期协作规则。"
+hermes_requires: ">=0.14.0"
+author: "Maotimotto"
+license: "Private"
+
+distribution_owned:
+  - SOUL.md
+  - skills/maotimotto-interaction/
+  - distribution.yaml
+  - README.md
+
